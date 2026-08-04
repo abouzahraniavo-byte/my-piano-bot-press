@@ -1,0 +1,12 @@
+{
+  "name": "my-piano-bot-press",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "bp start"
+  },
+  "dependencies": {
+    "@botpress/sdk": "latest",
+    "botpress": "latest"
+  }
+}
